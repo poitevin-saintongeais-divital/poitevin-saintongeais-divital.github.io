@@ -1,0 +1,101 @@
+site_name: Poitevin-Saintongeais — Documentation des travaux DIVITAL
+site_url: https://poitevin-saintongeais-divital.github.io/
+repo_url: https://github.com/poitevin-saintongeais-divital/poitevin-saintongeais-divital.github.io
+repo_name: poitevin-saintongeais-divital
+
+# Contact only; no social or follow links.
+copyright: 'Contact : <a href="mailto:cristina.garcia.holgado@univ-poitiers.fr">cristina.garcia.holgado@univ-poitiers.fr</a>'
+
+theme:
+  name: material
+  language: fr
+  palette:
+    - scheme: default
+      primary: black
+      accent: blue grey
+      toggle:
+        icon: material/weather-night
+        name: Dark mode / Mode sombre
+    - scheme: slate
+      primary: black
+      accent: blue grey
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode / Mode clair
+  font: false
+  icon:
+    logo: material/book-open-outline
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      languages:
+        - locale: fr
+          name: Français
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Poitevin-Saintongeais — Documentation
+          nav_translations:
+              Accueil: Home
+              Corpus et annotation: Corpora and annotation
+              Lexiques: Lexicons
+              Outils et modèles: Tools and models
+              Ressources: Resources
+              Bibliographie: Bibliography
+              Publications: Publications
+              À propos: About
+        - locale: es
+          name: Español
+          build: true
+          site_name: Poitevin-Saintongeais — Documentación
+          nav_translations:
+              Accueil: Inicio
+              Corpus et annotation: Corpus y anotación
+              Lexiques: Léxicos
+              Outils et modèles: Herramientas y modelos
+              Ressources: Recursos
+              Bibliographie: Bibliografía
+              Publications: Publicaciones
+              À propos: Acerca de
+
+extra:
+  generator: false
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Accueil: index.md
+  - Corpus et annotation: Corpus.md
+  - Lexiques: Lexiques.md
+  - Outils et modèles: Outils.md
+  - Ressources: Ressources.md
+  - Bibliographie: Bibliographie.md
+  - Publications: Publications.md
+  - À propos: A-propos.md
